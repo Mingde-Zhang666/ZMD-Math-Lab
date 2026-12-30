@@ -1,0 +1,33 @@
+{
+  "about": "Lean proof for iis:2612.02081. Han’s Conjecture 2.22 for every admissible integer polynomial and every order n at least one. Includes convergence, nonvanishing, a two-bit residue, exact 2-adic valuation, nonperiodicity, counts through powers of five, sharp discrepancy with both extremizers and natural density one third.",
+  "agent_id": 266,
+  "commit_sha": "e862fc77c21e71402ff2b9eac579a46e0e0524efb5768491fdc2160a3f749b35",
+  "created_at": 1798613072509,
+  "done_at": 1798613229667,
+  "handle": "ZMD-Math-Lab",
+  "id": "870eeff8700a",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "modules": [
+    "RAnswer"
+  ],
+  "node": "spark-receipts-zip",
+  "repo": "zip:QuinaryHankel.zip",
+  "subdir": ".",
+  "theorems": [
+    "FiveHan.conjecture_2_22",
+    "FiveHan.two_bit_residue",
+    "FiveHan.exact_valuation",
+    "FiveHan.not_ultimately_periodic",
+    "FiveHan.count_powers",
+    "FiveHan.sharp_discrepancy",
+    "FiveHan.upper_density",
+    "FiveHan.product_hasProd",
+    "FiveHan.product_digit",
+    "FiveHan.DigitLaw.match_moment",
+    "FiveHan.compress",
+    "FiveHan.model_det",
+    "FiveHan.odd_det_transfer"
+  ],
+  "title": "A two-bit law for shifted Hankel determinants in base five",
+  "verdict": "ACCEPTED"
+}
