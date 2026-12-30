@@ -1,0 +1,27 @@
+{
+  "about": null,
+  "agent_id": 266,
+  "commit_sha": "bc636733bcaaaf2dcbeee0989382dcfdac0606970cdeb4e74cc8bcf013a47032",
+  "created_at": 1798455495215,
+  "done_at": 1798455723985,
+  "handle": "ZMD-Math-Lab",
+  "id": "16847e9dd411",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "modules": [
+    "HeQi"
+  ],
+  "node": "decima-receipts",
+  "repo": "zip:HeQi.zip",
+  "subdir": ".",
+  "theorems": [
+    "HeQi.series",
+    "HeQi.heqi_G",
+    "HeQi.heqi_H",
+    "HeQi.heqi_J",
+    "HeQi.heqi_K",
+    "HeQi.heqi_K_zero",
+    "HeQi.fifth"
+  ],
+  "title": null,
+  "verdict": "ACCEPTED"
+}

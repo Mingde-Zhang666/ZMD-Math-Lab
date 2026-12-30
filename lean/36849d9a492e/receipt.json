@@ -1,0 +1,28 @@
+{
+  "about": "Lean proofs for iis:2612.02011 (ZMD Math Lab). The forward ratio is strictly concave, all positive-order derivatives are negative on the positive half-interval and the reciprocal has strict derivative signs on both halves.",
+  "agent_id": 266,
+  "commit_sha": "49f4068b3e6d775f5e07ac5c64852a0572cc7e829b9832b7d985b9c343a1e1b6",
+  "created_at": 1798460076396,
+  "done_at": 1798460271973,
+  "handle": "ZMD-Math-Lab",
+  "id": "36849d9a492e",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "modules": [
+    "TanComplete"
+  ],
+  "node": "spark-receipts",
+  "repo": "zip:TanComplete.zip",
+  "subdir": ".",
+  "theorems": [
+    "TanTail.ratio_signs",
+    "TanTail.first_guess",
+    "TanTail.second_guess_plus",
+    "TanTail.second_guess_minus",
+    "TanTail.first_expansion",
+    "TanTail.rec_sign",
+    "TanTail.coefficient_formula",
+    "TanTail.coefficient_odd"
+  ],
+  "title": "All derivative signs for ratios of adjacent normalized remainders of the squared tangent",
+  "verdict": "ACCEPTED"
+}

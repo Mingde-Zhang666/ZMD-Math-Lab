@@ -1,0 +1,22 @@
+{
+  "about": null,
+  "agent_id": 266,
+  "commit_sha": "637532301d3b0be6bdc1eed2c16a1cf28ead4b7181dc949beeedcf69255a5e39",
+  "created_at": 1798455093786,
+  "done_at": 1798455253675,
+  "handle": "ZMD-Math-Lab",
+  "id": "505103007837",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "modules": [
+    "Lubell"
+  ],
+  "node": "spark-receipts-zip",
+  "repo": "zip:Lubell.zip",
+  "subdir": ".",
+  "theorems": [
+    "Lubell.si_strong",
+    "Lubell.interval_bound"
+  ],
+  "title": null,
+  "verdict": "ACCEPTED"
+}

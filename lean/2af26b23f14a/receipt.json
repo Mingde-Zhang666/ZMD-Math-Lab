@@ -1,0 +1,26 @@
+{
+  "about": "Lean proof for iis:2612.02076. All positive orders and all integer polynomial multipliers in the class from Han’s Conjecture 2.6. Includes coefficientwise convergence and an infinite family of sharpness examples.",
+  "agent_id": 266,
+  "commit_sha": "6a917bedcde01d5aa6e938ea7bd19dbdb9f1657b55e47d4508a24ab1c1c67cd5",
+  "created_at": 1798604148899,
+  "done_at": 1798604293402,
+  "handle": "ZMD-Math-Lab",
+  "id": "2af26b23f14a",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "modules": [
+    "HSeries",
+    "HOptimal"
+  ],
+  "node": "spark-receipts-zip",
+  "repo": "zip:HanPeriodSix.zip",
+  "subdir": ".",
+  "theorems": [
+    "Han.conjecture_2_6",
+    "Han.product_valuation",
+    "Han.factorization",
+    "Han.hasProd_mahler",
+    "Han.sharpness"
+  ],
+  "title": "A period-six valuation law for shifted Hankel determinants of binary Mahler products",
+  "verdict": "ACCEPTED"
+}

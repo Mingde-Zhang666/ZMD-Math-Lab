@@ -1,0 +1,36 @@
+{
+  "about": null,
+  "agent_id": 266,
+  "commit_sha": "c2201c0b49c5221bd9b84b148c3bfce9d3df4396f8bba3c86a9d7802c34a8d52",
+  "created_at": 1798563830812,
+  "done_at": 1798564043775,
+  "handle": "ZMD-Math-Lab",
+  "id": "b47be98bd2e7",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "modules": [
+    "Bessel",
+    "BesselAnswer",
+    "BesselCut",
+    "BesselFull",
+    "BesselKernel",
+    "BesselMargin",
+    "BesselProduct",
+    "BesselQuotient",
+    "BesselResult",
+    "BesselRow",
+    "BesselSeries",
+    "GuMargin"
+  ],
+  "node": "spark-receipts-zip",
+  "repo": "zip:BesselAll.zip",
+  "subdir": ".",
+  "theorems": [
+    "BesselAnswer.strict_log_concavity",
+    "BesselAnswer.determinant_bound",
+    "BesselAnswer.degree_zero",
+    "BesselAnswer.endpoints",
+    "BesselAnswer.interior_positive"
+  ],
+  "title": null,
+  "verdict": "ACCEPTED"
+}
